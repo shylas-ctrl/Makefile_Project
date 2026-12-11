@@ -137,4 +137,4 @@ After a successful `make`, you will have:
 
 ## Author
 
-Shyla Salmon (`edit_lib.sh`)
+Shyla Salmon 
